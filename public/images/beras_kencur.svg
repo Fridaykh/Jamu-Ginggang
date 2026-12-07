@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Ilustrasi Jamu Beras Kencur">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8E1"/>
+      <stop offset="100%" stop-color="#F5E6C4"/>
+    </linearGradient>
+    <linearGradient id="drink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7C99B"/>
+      <stop offset="100%" stop-color="#C89F68"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="358" rx="150" ry="22" fill="#DCC59B" opacity="0.7"/>
+  <path d="M225 110 L375 110 L352 340 C350 352 340 358 326 358 L274 358 C260 358 250 352 248 340 Z" fill="#FFFFFF" fill-opacity="0.5" stroke="#2B1A12" stroke-width="5"/>
+  <path d="M232 148 L368 148 L348 336 C346 346 338 351 325 351 L275 351 C262 351 254 346 252 336 Z" fill="url(#drink)"/>
+  <ellipse cx="300" cy="148" rx="68" ry="12" fill="#F3DEC0"/>
+  <!-- Rice grains & galangal motif -->
+  <ellipse cx="195" cy="342" rx="10" ry="5" transform="rotate(-25 195 342)" fill="#FFFDF5" stroke="#8C6D46" stroke-width="2"/>
+  <ellipse cx="215" cy="350" rx="10" ry="5" transform="rotate(15 215 350)" fill="#FFFDF5" stroke="#8C6D46" stroke-width="2"/>
+  <ellipse cx="395" cy="340" rx="22" ry="14" fill="#B48A5A" stroke="#2B1A12" stroke-width="3"/>
+  <text x="300" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#C4161C">BERAS KENCUR</text>
+</svg>

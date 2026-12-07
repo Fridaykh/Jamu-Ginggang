@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Ilustrasi Jamu Pahitan">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E8F5E9"/>
+      <stop offset="100%" stop-color="#C8E6C9"/>
+    </linearGradient>
+    <linearGradient id="drink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2F6B3A"/>
+      <stop offset="100%" stop-color="#1B3B20"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="358" rx="150" ry="22" fill="#A5D6A7" opacity="0.7"/>
+  <path d="M225 110 L375 110 L352 340 C350 352 340 358 326 358 L274 358 C260 358 250 352 248 340 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#2B1A12" stroke-width="5"/>
+  <path d="M232 148 L368 148 L348 336 C346 346 338 351 325 351 L275 351 C262 351 254 346 252 336 Z" fill="url(#drink)"/>
+  <ellipse cx="300" cy="148" rx="68" ry="12" fill="#3E8E4C"/>
+  <!-- Herbal leaves -->
+  <path d="M180 340 Q205 295 230 335 Q205 360 180 340 Z" fill="#2F6B3A" stroke="#1B3B20" stroke-width="3"/>
+  <path d="M375 335 Q405 290 425 335 Q400 358 375 335 Z" fill="#2F6B3A" stroke="#1B3B20" stroke-width="3"/>
+  <text x="300" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#2F6B3A">PAHITAN</text>
+</svg>

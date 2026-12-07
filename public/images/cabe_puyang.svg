@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Ilustrasi Jamu Cabe Puyang">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDE8D7"/>
+      <stop offset="100%" stop-color="#F4C7A1"/>
+    </linearGradient>
+    <linearGradient id="drink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C2410C"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="358" rx="150" ry="22" fill="#D9A982" opacity="0.7"/>
+  <!-- Warm steam -->
+  <path d="M270 95 Q260 72 275 55" fill="none" stroke="#C4161C" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M305 90 Q295 68 310 50" fill="none" stroke="#C4161C" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M335 98 Q325 76 340 58" fill="none" stroke="#C4161C" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+  <path d="M225 115 L375 115 L352 340 C350 352 340 358 326 358 L274 358 C260 358 250 352 248 340 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#2B1A12" stroke-width="5"/>
+  <path d="M232 152 L368 152 L348 336 C346 346 338 351 325 351 L275 351 C262 351 254 346 252 336 Z" fill="url(#drink)"/>
+  <ellipse cx="300" cy="152" rx="68" ry="12" fill="#EA580C"/>
+  <!-- Javanese long pepper -->
+  <path d="M180 342 Q205 320 228 345" fill="none" stroke="#991B1B" stroke-width="10" stroke-linecap="round"/>
+  <text x="300" y="395" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="bold" fill="#C4161C">CABE PUYANG</text>
+</svg>

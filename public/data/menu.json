@@ -1,0 +1,215 @@
+{
+  "brand": {
+    "name": "Jamu Ginggang",
+    "founded": 1950,
+    "instagram": "@jamuginggang.jkt",
+    "story": {
+      "id": "Berdiri di Yogyakarta sejak 1950, Jamu Ginggang meracik rimpang segar pilihan dengan resep turun-temurun yang kini hadir melayani Anda di Yogyakarta dan Cabang Jakarta 1.",
+      "en": "Established in Yogyakarta since 1950, Jamu Ginggang crafts fresh herbal rhizomes using generational recipes, now serving you in Yogyakarta and Jakarta Branch 1.",
+      "zh": "始创于1950年日惹，Jamu Ginggang 传承祖传配方，精选新鲜草本根茎现制传统草本饮品，现服务于日惹总店与雅加达一分店。"
+    },
+    "hours": {
+      "id": "Buka setiap hari: 08.00 – 20.00 WIB",
+      "en": "Open daily: 08:00 – 20:00 WIB",
+      "zh": "每日营业：08:00 – 20:00 WIB"
+    }
+  },
+  "branches": {
+    "jogja": {
+      "id": "jogja",
+      "name": {
+        "id": "Yogyakarta (Pusat)",
+        "en": "Yogyakarta (Main)",
+        "zh": "日惹总店"
+      },
+      "address": "Jl. Masjid PA No. 32 Yogyakarta",
+      "whatsapp": "6281234567890"
+    },
+    "jkt1": {
+      "id": "jkt1",
+      "name": {
+        "id": "Cabang Jakarta 1",
+        "en": "Jakarta Branch 1",
+        "zh": "雅加达一分店"
+      },
+      "address": "Cabang Jakarta 1 (isi alamat lengkap cabang Jakarta)",
+      "whatsapp": "6281234567890"
+    }
+  },
+  "items": [
+    {
+      "id": "kunyit-asam",
+      "name": {
+        "id": "Kunyit Asam",
+        "en": "Kunyit Asam (Turmeric Tamarind)",
+        "zh": "姜黄罗望子饮 (Kunyit Asam)"
+      },
+      "price": 12000,
+      "isBestSeller": true,
+      "available": true,
+      "variants": ["Hangat", "Es"],
+      "image": "images/kunyit_asam.svg",
+      "ingredients": {
+        "id": ["Kunyit Segar", "Asam Jawa", "Gula Aren"],
+        "en": ["Fresh Turmeric", "Tamarind", "Palm Sugar"],
+        "zh": ["新鲜姜黄", "罗望子", "棕榈糖"]
+      },
+      "benefit": {
+        "id": "Segar, asam manis alami. Dipercaya secara tradisional membantu menyegarkan badan dan melancarkan pencernaan sehari-hari.",
+        "en": "Refreshing natural sweet-tangy taste. Traditionally enjoyed to refresh the body and support daily digestion.",
+        "zh": "酸甜清爽。传统上常用于提神解乏与日常消化保养。"
+      },
+      "caution": {
+        "id": "Mengandung gula aren asli. Penderita diabetes & ibu hamil sebaiknya konsultasi dokter.",
+        "en": "Contains natural palm sugar. Diabetics and pregnant guests should consult a doctor.",
+        "zh": "含天然棕榈糖。糖尿病患者及孕妇饮用前请咨询医生。"
+      },
+      "tags": ["segar", "pencernaan", "turis", "tidak-pedas", "kebugaran"]
+    },
+    {
+      "id": "beras-kencur",
+      "name": {
+        "id": "Beras Kencur",
+        "en": "Beras Kencur (Spiced Rice Galangal)",
+        "zh": "米香沙姜饮 (Beras Kencur)"
+      },
+      "price": 12000,
+      "isBestSeller": false,
+      "available": true,
+      "variants": ["Hangat", "Es"],
+      "image": "images/beras_kencur.svg",
+      "ingredients": {
+        "id": ["Beras Sangrai", "Kencur", "Jahe Ringan"],
+        "en": ["Roasted Rice", "Aromatic Galangal", "Mild Ginger"],
+        "zh": ["烘烤大米", "沙姜", "微辛生姜"]
+      },
+      "benefit": {
+        "id": "Lembut, manis hangat, dan tidak pahit. Dipercaya secara tradisional meredakan pegal setelah beraktivitas.",
+        "en": "Smooth, mildly sweet, warming, and never bitter. Traditionally enjoyed to soothe body fatigue after activity.",
+        "zh": "口感柔和香甜微温、不苦涩。传统上用于舒缓日常劳累与身体酸痛。"
+      },
+      "caution": {
+        "id": "Mengandung gula aren asli.",
+        "en": "Contains natural palm sugar.",
+        "zh": "含天然棕榈糖。"
+      },
+      "tags": ["pegal", "capek", "tidak-pedas", "tidak-pahit", "manis"]
+    },
+    {
+      "id": "temulawak",
+      "name": {
+        "id": "Temulawak",
+        "en": "Temulawak (Javanese Curcuma)",
+        "zh": "爪哇姜黄饮 (Temulawak)"
+      },
+      "price": 12000,
+      "isBestSeller": false,
+      "available": true,
+      "variants": ["Hangat", "Es"],
+      "image": "images/temulawak.svg",
+      "ingredients": {
+        "id": ["Temulawak Asli", "Kayu Manis"],
+        "en": ["Javanese Ginger (Curcuma)", "Cinnamon"],
+        "zh": ["爪哇姜黄", "肉桂"]
+      },
+      "benefit": {
+        "id": "Aroma rempah yang menenangkan, dipercaya secara tradisional membantu menjaga daya tahan tubuh dan menambah nafsu makan.",
+        "en": "Soothing earthy spice aroma, traditionally trusted to support general vitality and stimulate appetite.",
+        "zh": "草本香气醇厚舒缓，传统上用于增强体力与促进食欲。"
+      },
+      "caution": {
+        "id": "",
+        "en": "",
+        "zh": ""
+      },
+      "tags": ["nafsu-makan", "imun", "daya-tahan"]
+    },
+    {
+      "id": "cabe-puyang",
+      "name": {
+        "id": "Cabe Puyang",
+        "en": "Cabe Puyang (Javanese Pepper & Ginger)",
+        "zh": "荜茇姜饮 (Cabe Puyang)"
+      },
+      "price": 14000,
+      "isBestSeller": false,
+      "available": true,
+      "variants": ["Hangat", "Es"],
+      "image": "images/cabe_puyang.svg",
+      "ingredients": {
+        "id": ["Cabe Jawa", "Lempuyang"],
+        "en": ["Javanese Long Pepper", "Bitter Ginger (Lempuyang)"],
+        "zh": ["爪哇荜茇", "野姜"]
+      },
+      "benefit": {
+        "id": "Rasa hangat meresap ke otot, pilihan favorit untuk membantu meredakan pegal linu dan rasa masuk angin.",
+        "en": "Deep warming sensation for muscles; a classic favorite for relieving stiffness, chills, and bloating.",
+        "zh": "温热入肌理，适合缓解肌肉酸痛、受凉与腹胀不适。"
+      },
+      "caution": {
+        "id": "Rasa cukup hangat/pedas rempah; ibu hamil atau maag sensitif sebaiknya konsultasi atau pilih Beras Kencur.",
+        "en": "Noticeably warming/spicy; pregnant guests or sensitive stomachs should consult or choose Beras Kencur.",
+        "zh": "温热辛香感较强；孕妇或胃部敏感者建议咨询医生或改选 Beras Kencur。"
+      },
+      "tags": ["masuk-angin", "pegal-linu", "hangat", "kembung"]
+    },
+    {
+      "id": "pahitan",
+      "name": {
+        "id": "Pahitan",
+        "en": "Pahitan (Pure Bitter Herbal)",
+        "zh": "纯苦草本饮 (Pahitan)"
+      },
+      "price": 13000,
+      "isBestSeller": false,
+      "available": true,
+      "variants": ["Hangat", "Es"],
+      "image": "images/pahitan.svg",
+      "ingredients": {
+        "id": ["Sambiloto", "Brotowali"],
+        "en": ["Andrographis (Sambiloto)", "Heart-leaved Moonseed (Brotowali)"],
+        "zh": ["穿心莲", "宽筋藤"]
+      },
+      "benefit": {
+        "id": "Pahit murni tanpa tambahan gula, dipercaya secara tradisional membantu menyegarkan kulit dan metabolisme tubuh.",
+        "en": "Pure herbal bitterness with zero added sugar; traditionally enjoyed to support skin clarity and metabolism.",
+        "zh": "纯正草本苦味且无添加糖，传统上用于调理肤质与促进代谢。"
+      },
+      "caution": {
+        "id": "Tanpa gula (ramah bagi yang mengurangi manis). Tidak disarankan untuk ibu hamil tanpa anjuran dokter.",
+        "en": "Sugar-free (suitable for low-sugar preference). Pregnant guests should consult a doctor first.",
+        "zh": "无糖配方（适合控糖人士）。孕妇饮用前请先咨询医生。"
+      },
+      "tags": ["tanpa-gula", "gula", "pahit", "kulit"]
+    },
+    {
+      "id": "wedang-jahe",
+      "name": {
+        "id": "Wedang Jahe",
+        "en": "Wedang Jahe (Charred Ginger Infusion)",
+        "zh": "烤姜香茅茶 (Wedang Jahe)"
+      },
+      "price": 12000,
+      "isBestSeller": false,
+      "available": true,
+      "variants": ["Hangat", "Es"],
+      "image": "images/wedang_jahe.svg",
+      "ingredients": {
+        "id": ["Jahe Emprit Bakar", "Sereh"],
+        "en": ["Charred Local Ginger", "Lemongrass"],
+        "zh": ["炭烤小黄姜", "香茅"]
+      },
+      "benefit": {
+        "id": "Hangat menenangkan tenggorokan dan membantu tubuh lebih rileks sebelum beristirahat di malam hari.",
+        "en": "Warm, soothing on the throat, and helps the body relax comfortably before rest.",
+        "zh": "温润舒缓咽喉，有助于身体放松与夜间安睡。"
+      },
+      "caution": {
+        "id": "",
+        "en": "",
+        "zh": ""
+      },
+      "tags": ["susah-tidur", "rileks", "tenggorokan", "hangat", "masuk-angin"]
+    }
+  ]
+}

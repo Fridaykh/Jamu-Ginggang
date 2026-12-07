@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generator QR Meja — Jamu Ginggang</title>
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.4/build/qrcode.min.js"></script>
+  <style>
+    @media print {
+      .no-print { display: none !important; }
+      body { background: #ffffff !important; }
+      .qr-card { break-inside: avoid; page-break-inside: avoid; border: 2px solid #2B1A12 !important; }
+    }
+  </style>
+</head>
+<body class="bg-[#FFF8E1] text-[#2B1A12] font-sans antialiased min-h-screen">
+  <div class="max-w-5xl mx-auto p-6">
+    <!-- Controls (Hidden when printing) -->
+    <section class="no-print bg-white rounded-2xl p-6 shadow-sm border border-[#CCC6B1] mb-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <div class="flex items-center gap-3">
+          <img src="images/logo.png" alt="Logo Jamu Ginggang" class="w-12 h-12 rounded-full border border-[#CCC6B1] bg-[#FFD21F]">
+          <div>
+            <h1 class="text-2xl font-bold text-[#C4161C]">Generator QR Code Meja</h1>
+            <p class="text-sm text-[#4A4737]">Gratis Rp 0 — Langsung cetak atau unduh gambar PNG per meja</p>
+          </div>
+        </div>
+        <a href="index.html" class="px-4 py-2 rounded-full bg-[#2B1A12] text-[#FFD21F] text-sm font-bold">← Kembali ke Menu</a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+        <div class="md:col-span-2">
+          <label class="block text-sm font-bold mb-1" for="base-url">Alamat Website Final (Vercel)</label>
+          <input id="base-url" type="url" class="w-full rounded-xl border border-[#CCC6B1] px-3 py-2.5 text-sm" placeholder="https://jamu-ginggang.vercel.app">
+        </div>
+        <div>
+          <label class="block text-sm font-bold mb-1" for="branch-select">Cabang</label>
+          <select id="branch-select" class="w-full rounded-xl border border-[#CCC6B1] px-3 py-2.5 text-sm">
+            <option value="jogja">Yogyakarta (Pusat)</option>
+            <option value="jkt1">Cabang Jakarta 1</option>
+          </select>
+        </div>
+        <div class="grid grid-cols-2 gap-2">
+          <div>
+            <label class="block text-sm font-bold mb-1" for="table-start">Meja Awal</label>
+            <input id="table-start" type="number" min="1" max="100" value="1" class="w-full rounded-xl border border-[#CCC6B1] px-3 py-2.5 text-sm">
+          </div>
+          <div>
+            <label class="block text-sm font-bold mb-1" for="table-end">Meja Akhir</label>
+            <input id="table-end" type="number" min="1" max="100" value="10" class="w-full rounded-xl border border-[#CCC6B1] px-3 py-2.5 text-sm">
+          </div>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-3 mt-5">
+        <button type="button" onclick="generateQRCodes()" class="px-6 py-3 rounded-full bg-[#C4161C] text-white font-bold text-sm hover:opacity-90">
+          Buat QR Code
+        </button>
+        <button type="button" onclick="window.print()" class="px-6 py-3 rounded-full bg-[#2B1A12] text-[#FFD21F] font-bold text-sm hover:opacity-90">
+          Cetak Semua (Print / PDF)
+        </button>
+      </div>
+    </section>
+
+    <!-- Generated Printable Cards -->
+    <div id="qr-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6"></div>
+  </div>
+
+  <script>
+    document.getElementById('base-url').value = window.location.origin;
+
+    function generateQRCodes() {
+      const grid = document.getElementById('qr-grid');
+      const baseUrl = document.getElementById('base-url').value.trim().replace(/\/+$/, '') || window.location.origin;
+      const branch = document.getElementById('branch-select').value;
+      const start = Math.max(1, parseInt(document.getElementById('table-start').value, 10) || 1);
+      const end = Math.max(start, Math.min(100, parseInt(document.getElementById('table-end').value, 10) || start));
+      const branchTitle = branch === 'jkt1' ? 'Cabang Jakarta 1' : 'Yogyakarta';
+
+      grid.innerHTML = '';
+
+      for (let meja = start; meja <= end; meja++) {
+        const targetUrl = `${baseUrl}/?cabang=${encodeURIComponent(branch)}&meja=${meja}`;
+        const card = document.createElement('div');
+        card.className = 'qr-card bg-white rounded-2xl p-5 border-2 border-[#2B1A12] flex flex-col items-center text-center gap-3 shadow-sm';
+
+        const header = document.createElement('div');
+        header.className = 'w-full bg-[#FFD21F] rounded-xl py-2 px-3 flex items-center justify-center gap-2';
+        header.innerHTML = `
+          <img src="images/logo.png" alt="Logo" class="w-8 h-8 rounded-full border border-[#2B1A12]">
+          <span class="font-bold text-[#C4161C] text-base">Jamu Ginggang</span>
+        `;
+
+        const canvas = document.createElement('canvas');
+        canvas.className = 'rounded-lg';
+
+        const label = document.createElement('div');
+        label.innerHTML = `
+          <p class="text-xl font-extrabold text-[#2B1A12]">MEJA ${meja}</p>
+          <p class="text-xs font-semibold text-[#4A4737]">${branchTitle} • Sejak 1950</p>
+          <p class="text-sm font-bold text-[#C4161C] mt-1">Scan untuk Menu / Scan for Menu</p>
+        `;
+
+        const dlBtn = document.createElement('button');
+        dlBtn.type = 'button';
+        dlBtn.className = 'no-print text-xs font-bold px-4 py-2 rounded-full bg-[#F8F1DA] border border-[#CCC6B1] hover:bg-[#E9E2CC]';
+        dlBtn.textContent = `Unduh PNG Meja ${meja}`;
+        dlBtn.onclick = function () {
+          const a = document.createElement('a');
+          a.download = `qr-jamu-ginggang-${branch}-meja-${meja}.png`;
+          a.href = canvas.toDataURL('image/png');
+          a.click();
+        };
+
+        card.appendChild(header);
+        card.appendChild(canvas);
+        card.appendChild(label);
+        card.appendChild(dlBtn);
+        grid.appendChild(card);
+
+        if (window.QRCode) {
+          QRCode.toCanvas(canvas, targetUrl, {
+            width: 210,
+            margin: 2,
+            color: { dark: '#2B1A12', light: '#FFFFFF' },
+          });
+        }
+      }
+    }
+
+    generateQRCodes();
+  </script>
+</body>
+</html>

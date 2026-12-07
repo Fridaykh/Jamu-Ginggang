@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" role="img" aria-label="Ilustrasi Jamu Temulawak">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF4CC"/>
+      <stop offset="100%" stop-color="#F6D57A"/>
+    </linearGradient>
+    <linearGradient id="drink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAB308"/>
+      <stop offset="100%" stop-color="#B45309"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" fill="url(#bg)"/>
+  <ellipse cx="300" cy="358" rx="150" ry="22" fill="#DFBE66" opacity="0.7"/>
+  <path d="M225 110 L375 110 L352 340 C350 352 340 358 326 358 L274 358 C260 358 250 352 248 340 Z" fill="#FFFFFF" fill-opacity="0.45" stroke="#2B1A12" stroke-width="5"/>
+  <path d="M232 148 L368 148 L348 336 C346 346 338 351 325 351 L275 351 C262 351 254 346 252 336 Z" fill="url(#drink)"/>
+  <ellipse cx="300" cy="148" rx="68" ry="12" fill="#FACC15"/>
+  <!-- Cinnamon stick -->
+  <rect x="330" y="96" width="16" height="110" rx="6" transform="rotate(18 330 96)" fill="#78350F" stroke="#2B1A12" stroke-width="3"/>
+  <circle cx="205" cy="338" r="20" fill="#FACC15" stroke="#854D0E" stroke-width="3"/>
+  <text x="300" y="68" text-anchor="middle" font-family="Georgia, serif" font-size="26" font-weight="bold" fill="#C4161C">TEMULAWAK</text>
+</svg>

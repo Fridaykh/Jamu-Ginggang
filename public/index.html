@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jamu Ginggang — Sejak 1950</title>
+  <meta name="description" content="Buku menu digital & panduan herbal Tanya Mbok Jamu — Jamu Ginggang Sejak 1950 Yogyakarta & Jakarta.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'primary': '#C4161C',
+            'on-primary': '#FFFFFF',
+            'hero-yellow': '#FFD21F',
+            'on-hero-yellow': '#2B1A12',
+            'surface': '#FFF8E1',
+            'on-surface': '#2B1A12',
+            'surface-container-low': '#FFFBFF',
+            'surface-container': '#F8F1DA',
+            'surface-container-high': '#E9E2CC',
+            'on-surface-variant': '#4A4737',
+            'herbal-green': '#2F6B3A',
+            'herbal-container': '#C6FFC7',
+            'on-herbal-container': '#002108',
+            'whatsapp-green': '#1B7A3E',
+            'on-whatsapp-green': '#FFFFFF',
+            'espresso-dark': '#2B1A12',
+            'on-espresso-dark': '#FFD21F',
+            'outline': '#7C7765',
+            'outline-variant': '#CCC6B1',
+          },
+          borderRadius: {
+            'sm': '6px',
+            'DEFAULT': '12px',
+            'md': '16px',
+            'lg': '20px',
+            'xl': '28px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '48px',
+            'page-margin': '20px',
+          },
+          fontFamily: {
+            'display': ['"Playfair"', 'Georgia', 'serif'],
+            'headline': ['"Playfair"', 'Georgia', 'serif'],
+            'body': ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            'label': ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            'mono': ['"Spline Sans Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['44px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '34px', fontWeight: '700' }],
+            'headline-md': ['26px', { lineHeight: '34px', fontWeight: '700' }],
+            'headline-sm': ['20px', { lineHeight: '28px', fontWeight: '700' }],
+            'body-lg': ['18px', { lineHeight: '28px', fontWeight: '400' }],
+            'body-md': ['18px', { lineHeight: '26px', fontWeight: '500' }],
+            'label-lg': ['16px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '700' }],
+            'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+            'mono-price': ['18px', { lineHeight: '24px', fontWeight: '700' }],
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Spline+Sans+Mono:wght@700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased min-h-screen pb-32">
+
+  <!-- 1. Sticky Top Bar -->
+  <header class="sticky top-0 z-40 bg-surface/95 backdrop-blur border-b border-outline-variant">
+    <div class="max-w-[1120px] mx-auto px-page-margin md:px-gutter-xl py-3 flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm md:gap-gutter-md min-w-0">
+        <img src="images/logo.png" alt="Logo Jamu Ginggang" class="w-11 h-11 md:w-12 md:h-12 rounded-full object-cover border border-outline-variant shrink-0 bg-hero-yellow">
+        <div class="flex flex-col md:flex-row md:items-center md:gap-gutter-sm min-w-0">
+          <span class="font-headline text-headline-sm md:text-headline-md text-on-surface leading-tight truncate">Jamu Ginggang</span>
+          <span id="table-badge" role="status" class="inline-flex items-center self-start px-2.5 py-0.5 rounded-full bg-surface-container text-on-surface font-mono text-label-md border border-outline-variant">
+            Yogyakarta
+          </span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-lg shrink-0">
+        <nav class="hidden md:flex items-center gap-gutter-lg" aria-label="Navigasi Utama">
+          <a href="#best-seller" data-i18n="navBestSeller" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors">Best Seller</a>
+          <a href="#daftar-menu" data-i18n="navMenu" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors">Buku Menu</a>
+          <a href="#cerita-kami" data-i18n="navStory" class="font-label text-label-lg text-on-surface hover:text-primary transition-colors">Sejak 1950</a>
+        </nav>
+
+        <!-- Accessible 2-Language Switcher (ID | EN) -->
+        <div class="inline-flex items-center rounded-full bg-surface-container p-1 border border-outline-variant" role="group" aria-label="Pilih Bahasa">
+          <button type="button" onclick="setLang('id')" id="lang-id" class="min-h-[44px] px-4 rounded-full bg-espresso-dark text-on-espresso-dark font-label text-label-md transition-colors">ID</button>
+          <button type="button" onclick="setLang('en')" id="lang-en" class="min-h-[44px] px-4 rounded-full text-on-surface font-label text-label-md transition-colors">EN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Hero Section ("Tanya Mbok Jamu") -->
+    <section class="bg-gradient-to-b from-hero-yellow via-hero-yellow to-surface text-on-hero-yellow px-page-margin md:px-0 pt-gutter-lg md:pt-section pb-14 md:pb-20">
+      <div class="max-w-[1120px] mx-auto md:px-gutter-xl flex flex-col gap-gutter-lg md:gap-gutter-xl">
+        <div class="text-center max-w-3xl mx-auto flex flex-col items-center gap-gutter-sm">
+          <h1 id="hero-greeting" data-i18n="heroGreeting" class="font-headline text-display-lg-mobile md:text-display-lg text-on-hero-yellow text-balance">
+            Sugeng rawuh! Badan sampeyan rasane piye hari ini?
+          </h1>
+          <p data-i18n="heroSubtitle" class="font-body text-body-md md:text-body-lg text-on-hero-yellow">
+            Asisten Herbal Warisan 1950 — Pilih keluhan Anda atau tanyakan langsung ke Mbok Jamu.
+          </p>
+        </div>
+
+        <!-- Centerpiece AI Card -->
+        <div class="bg-surface text-on-surface rounded-xl p-gutter-md md:p-gutter-xl shadow-sm border border-outline-variant/60 flex flex-col md:grid md:grid-cols-12 gap-gutter-md md:gap-gutter-xl items-center">
+          <!-- Mbok Jamu Avatar -->
+          <div class="md:col-span-4 flex flex-col items-center text-center gap-2 pt-1">
+            <img src="images/logo.png" alt="Mbok Jamu Ginggang" class="w-24 h-24 md:w-36 md:h-36 rounded-full object-cover border-4 border-hero-yellow shadow-sm bg-hero-yellow">
+            <span data-i18n="mbokBadge" class="inline-block px-4 py-1 rounded-full bg-hero-yellow text-on-hero-yellow font-label text-label-md md:text-label-lg">
+              Tanya Mbok Jamu
+            </span>
+            <p data-i18n="mbokCaption" class="hidden md:block font-body text-label-md text-on-surface-variant">
+              Panduan Jamu Tradisional Sejak 1950
+            </p>
+          </div>
+
+          <!-- Chat Form, Chips & AI Reply -->
+          <div class="w-full md:col-span-8 flex flex-col gap-gutter-md">
+            <form onsubmit="handleChatSubmit(event)" class="flex items-center gap-gutter-sm bg-surface-container rounded-full p-1.5 pl-4 border border-outline-variant">
+              <input id="chat-input" type="text" placeholder="Ceritakan keluhan Anda..." aria-label="Ceritakan keluhan Anda" class="w-full bg-transparent border-0 focus:ring-0 font-body text-body-lg text-on-surface placeholder:text-on-surface-variant py-2">
+              <button id="mic-btn" type="button" onclick="toggleVoiceInput()" aria-label="Rekam suara" title="Bicara lewat mikrofon" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-low text-on-surface shrink-0 transition-colors hover:bg-surface-container-high border border-outline-variant/50">
+                <span class="material-symbols-outlined" aria-hidden="true">mic</span>
+              </button>
+              <button id="send-btn" type="submit" aria-label="Kirim pertanyaan" class="inline-flex items-center justify-center min-h-[48px] px-5 rounded-full bg-primary text-on-primary font-label text-label-lg shrink-0 transition-opacity hover:opacity-90">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">send</span>
+              </button>
+            </form>
+
+            <!-- 5 Quick-Suggestion Chips (0 API Quota, Instant) -->
+            <div class="flex flex-wrap gap-gutter-sm" id="quick-chips">
+              <button type="button" onclick="askQuick('pegal')" data-i18n="chipPegal" class="inline-flex items-center justify-center min-h-[48px] px-5 rounded-full bg-surface-container text-on-surface font-label text-label-lg hover:bg-surface-container-high active:scale-[0.98] transition-all border border-outline-variant/60">Pegal Linu</button>
+              <button type="button" onclick="askQuick('masukAngin')" data-i18n="chipAngin" class="inline-flex items-center justify-center min-h-[48px] px-5 rounded-full bg-surface-container text-on-surface font-label text-label-lg hover:bg-surface-container-high active:scale-[0.98] transition-all border border-outline-variant/60">Masuk Angin</button>
+              <button type="button" onclick="askQuick('susahTidur')" data-i18n="chipTidur" class="inline-flex items-center justify-center min-h-[48px] px-5 rounded-full bg-surface-container text-on-surface font-label text-label-lg hover:bg-surface-container-high active:scale-[0.98] transition-all border border-outline-variant/60">Susah Tidur</button>
+              <button type="button" onclick="askQuick('nafsuMakan')" data-i18n="chipNafsu" class="inline-flex items-center justify-center min-h-[48px] px-5 rounded-full bg-surface-container text-on-surface font-label text-label-lg hover:bg-surface-container-high active:scale-[0.98] transition-all border border-outline-variant/60">Kurang Nafsu Makan</button>
+              <button type="button" onclick="askQuick('tourist')" class="inline-flex items-center justify-center gap-2 min-h-[48px] px-5 rounded-full bg-surface-container text-on-surface font-label text-label-lg hover:bg-surface-container-high active:scale-[0.98] transition-all border border-outline-variant/60">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">translate</span>
+                <span data-i18n="chipTourist">I'm a Tourist</span>
+              </button>
+            </div>
+
+            <!-- AI Reply Bubble + Mini Recommendation Card -->
+            <div id="ai-reply-box" class="hidden bg-surface-container text-on-surface rounded-lg p-gutter-md border border-outline-variant/60">
+              <div class="flex items-start gap-gutter-sm mb-gutter-md">
+                <span class="material-symbols-outlined text-primary shrink-0 mt-1" aria-hidden="true">spa</span>
+                <div class="flex-1 min-w-0">
+                  <p id="ai-reply-text" class="font-body text-body-lg text-on-surface text-pretty"></p>
+                  <p id="ai-reply-note" class="hidden mt-2 text-label-md text-on-surface-variant bg-surface px-3 py-1.5 rounded-DEFAULT border border-outline-variant/60"></p>
+                </div>
+              </div>
+
+              <div id="ai-rec-card" class="hidden flex flex-wrap items-center justify-between gap-gutter-sm bg-surface-container-low rounded-DEFAULT p-3 border border-outline-variant/50">
+                <div class="flex items-center gap-gutter-sm min-w-0">
+                  <img id="ai-rec-img" src="images/beras_kencur.svg" alt="Rekomendasi Jamu" class="w-14 h-14 rounded-sm object-cover shrink-0">
+                  <div class="min-w-0">
+                    <p id="ai-rec-name" class="font-headline text-headline-sm text-on-surface truncate"></p>
+                    <p id="ai-rec-price" class="font-mono text-mono-price text-primary tabular-nums"></p>
+                  </div>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                  <button id="ai-rec-add" type="button" class="inline-flex items-center justify-center min-h-[44px] px-4 rounded-full bg-espresso-dark text-on-espresso-dark font-label text-label-md hover:opacity-90">
+                    + Pilih
+                  </button>
+                  <a id="ai-rec-wa" href="#" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-1.5 min-h-[44px] px-4 rounded-full bg-whatsapp-green text-on-whatsapp-green font-label text-label-md hover:opacity-90">
+                    <span data-i18n="waQuickBtn">Pesan WA</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Exit Path for Elderly -->
+        <div class="text-center">
+          <a href="#daftar-menu" data-i18n="exitToMenu" class="inline-flex items-center justify-center min-h-[48px] px-6 rounded-full bg-espresso-dark text-on-espresso-dark font-label text-label-lg transition-opacity hover:opacity-90 shadow-sm">
+            ↓ Langsung Lihat Daftar Menu
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Best Seller Highlight Section -->
+    <section id="best-seller" class="max-w-[1120px] mx-auto px-page-margin md:px-gutter-xl py-section">
+      <!-- Rendered dynamically by app.js -->
+    </section>
+
+    <div class="max-w-[1120px] mx-auto px-page-margin md:px-gutter-xl">
+      <div class="border-t-2 border-dashed border-outline-variant"></div>
+    </div>
+
+    <!-- 4. Editorial Magazine-Style Menu Section (NO card boxes) -->
+    <section id="daftar-menu" class="max-w-[1120px] mx-auto px-page-margin md:px-gutter-xl py-section">
+      <div class="mb-gutter-xl">
+        <h2 data-i18n="menuHeading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-primary mb-2">Buku Menu Jamu</h2>
+        <p data-i18n="menuSubtitle" class="font-body text-body-lg text-on-surface-variant max-w-prose">
+          Racikan segar setiap pagi. Pilih Hangat atau Es lalu tekan + Pilih untuk menambahkan ke pesanan Anda.
+        </p>
+      </div>
+
+      <div id="menu-list" class="flex flex-col gap-section">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </section>
+
+    <!-- 5. Heritage Profile Section ("Cerita Kami — Sejak 1950") -->
+    <section id="cerita-kami" class="bg-surface-container py-section border-y border-outline-variant/60">
+      <div class="max-w-[1120px] mx-auto px-page-margin md:px-gutter-xl grid grid-cols-1 md:grid-cols-12 gap-gutter-lg md:gap-gutter-xl items-center">
+        <div class="md:col-span-6">
+          <img src="images/warung_1950.svg" onerror="this.src='images/warung_1950.svg'" alt="Suasana meracik Jamu Ginggang sejak 1950" class="w-full h-56 md:h-72 object-cover rounded-lg border border-outline-variant/60">
+        </div>
+        <div class="md:col-span-6 flex flex-col gap-gutter-md">
+          <span data-i18n="storyKicker" class="inline-block font-label text-label-md text-primary tracking-wide">WARISAN KELUARGA</span>
+          <h2 data-i18n="storyHeading" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Cerita Kami — Sejak 1950</h2>
+          <p id="story-body" class="font-body text-body-lg text-on-surface text-pretty max-w-prose"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Footer & WhatsApp Contact -->
+    <footer class="max-w-[1120px] mx-auto px-page-margin md:px-gutter-xl py-section">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-2">
+          <h2 data-i18n="footerHeading" class="font-headline text-headline-md text-on-surface">Kunjungi &amp; Hubungi Kami</h2>
+          <p id="footer-address" class="font-body text-body-lg text-on-surface-variant"></p>
+          <p id="footer-hours" class="font-body text-body-lg text-on-surface-variant"></p>
+          <p id="footer-ig" class="font-body text-body-lg text-on-surface-variant"></p>
+
+          <!-- Branch Switcher -->
+          <div class="flex flex-wrap items-center gap-2 pt-2">
+            <span data-i18n="branchLabel" class="font-label text-label-md text-on-surface-variant">Cabang aktif:</span>
+            <button type="button" onclick="setBranch('jogja')" id="branch-btn-jogja" class="min-h-[40px] px-4 rounded-full border border-outline-variant font-label text-label-md">Yogyakarta</button>
+            <button type="button" onclick="setBranch('jkt1')" id="branch-btn-jkt1" class="min-h-[40px] px-4 rounded-full border border-outline-variant font-label text-label-md">Jakarta 1</button>
+          </div>
+        </div>
+
+        <a id="footer-wa-btn" href="#" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2 min-h-[52px] px-6 rounded-full bg-whatsapp-green text-on-whatsapp-green font-label text-label-lg hover:opacity-90 shrink-0 shadow-sm">
+          <svg class="w-6 h-6 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.313.328-.141.625.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.359 2.422 1.516.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.688-.141.281.109 1.781.844 2.078 1 .297.156.5.219.578.344.078.125.078.734-.172 1.438z"/></svg>
+          <span data-i18n="footerWaCta">Chat &amp; Pesan via WhatsApp</span>
+        </a>
+      </div>
+    </footer>
+  </main>
+
+  <!-- 7. Floating Bottom-Right Circular WhatsApp Button -->
+  <a id="floating-wa-btn" href="#" target="_blank" rel="noopener" aria-label="Chat via WhatsApp" class="fixed bottom-6 right-4 md:right-6 z-40 w-14 h-14 rounded-full bg-whatsapp-green text-on-whatsapp-green shadow-lg inline-flex items-center justify-center hover:opacity-90 transition-all">
+    <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.766.469 3.484 1.344 5l-1.406 5.156 5.281-1.375c1.469.797 3.109 1.219 4.75 1.219 5.516 0 9.969-4.453 9.969-9.969S17.547 2 12.031 2zm5.813 14.125c-.25.703-1.438 1.344-2 1.422-.531.078-1.203.109-1.938-.125-.453-.141-1.031-.328-1.766-.641-3.094-1.328-5.109-4.453-5.266-4.656-.156-.203-1.266-1.688-1.266-3.219 0-1.531.797-2.281 1.078-2.594.281-.313.609-.391.813-.391.203 0 .406.016.578.016.188 0 .438-.078.688.516.25.609.859 2.094.938 2.25.078.156.125.344.016.547-.109.203-.156.344-.313.531-.156.188-.328.422-.469.563-.156.156-.313.328-.141.625.172.297.781 1.281 1.672 2.078 1.156 1.031 2.125 1.359 2.422 1.516.297.156.469.125.641-.078.172-.203.75-.875.953-1.172.203-.297.406-.25.688-.141.281.109 1.781.844 2.078 1 .297.156.5.219.578.344.078.125.078.734-.172 1.438z"/></svg>
+  </a>
+
+  <!-- 8. Fixed Sticky Bottom Order Bar (Hidden when cart is empty) -->
+  <div id="sticky-order-bar" class="hidden fixed bottom-0 left-0 right-0 z-50 bg-espresso-dark text-surface py-3.5 shadow-[0_-4px_20px_rgba(0,0,0,0.2)] border-t border-outline">
+    <div class="max-w-[1120px] mx-auto px-page-margin md:px-gutter-xl flex items-center justify-between gap-gutter-sm">
+      <div class="min-w-0">
+        <p id="order-summary-text" class="font-mono text-mono-price text-hero-yellow tabular-nums truncate"></p>
+        <p id="order-detail-text" class="font-body text-label-md text-surface/90 truncate"></p>
+      </div>
+      <div class="flex items-center gap-2 shrink-0">
+        <button type="button" onclick="clearCart()" aria-label="Kosongkan pesanan" class="inline-flex items-center justify-center w-11 h-11 rounded-full border border-outline text-surface/80 hover:text-surface hover:bg-white/10">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">delete</span>
+        </button>
+        <a id="order-wa-link" href="#" target="_blank" rel="noopener" class="inline-flex items-center justify-center min-h-[48px] px-5 md:px-7 rounded-full bg-primary text-on-primary font-label text-label-lg hover:opacity-90">
+          <span data-i18n="orderBarBtn">Kirim ke WA →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
